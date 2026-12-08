@@ -69,3 +69,7 @@ Apply `Chubby Cherub Redone v1.0.ips` to your own Chubby Cherub (USA) ROM. The p
 - Build from source: `python tools/build.py OUT.nes` with your own ROM in `rom/` (see the technical notes)
 
 Chubby Cherub is a trademark of its owners. This is an unofficial fan patch; no ROM is distributed.
+
+---
+
+<p align="center"><i>To my Mom</i></p>

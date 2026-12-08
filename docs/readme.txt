@@ -53,3 +53,5 @@ Source, changelog, technical notes and test report:
 https://github.com/RetchERez/Chubby-Cherub-Redone
 
 Chubby Cherub is a trademark of its owners. This is an unofficial fan patch.
+
+                             To my Mom
