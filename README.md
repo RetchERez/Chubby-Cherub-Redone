@@ -4,13 +4,17 @@ A gameplay and fairness overhaul of Chubby Cherub (USA) by RetchERezzed. It keep
 
 **Status:** v1.0 released. Download the zip (IPS patch + readme.txt) from the [Releases page](https://github.com/RetchERez/Chubby-Cherub-Redone/releases). No ROM is included.
 
+<p><img src="screenshots/v1.0/gameplay.gif" width="512"></p>
+
 <p>
-<img src="screenshots/v1.0/01_three_hearts.png" width="360"> <img src="screenshots/v1.0/06_ending.png" width="360">
-<img src="screenshots/v1.0/02_hell_original.png" width="360"> <img src="screenshots/v1.0/03_hell_redone.png" width="360">
-<img src="screenshots/v1.0/04_jewel_sparkle.png" width="360"> <img src="screenshots/v1.0/05_jewel_food.png" width="360">
+<img src="screenshots/v1.0/01_title.png" width="256"> <img src="screenshots/v1.0/02_stage1_hearts.png" width="256"> <img src="screenshots/v1.0/03_stage4_forest.png" width="256">
+<img src="screenshots/v1.0/04_stage6_city.png" width="256"> <img src="screenshots/v1.0/05_heaven.png" width="256"> <img src="screenshots/v1.0/06_stop_sign.png" width="256">
+<img src="screenshots/v1.0/07_window_dog.png" width="256"> <img src="screenshots/v1.0/08_stage9.png" width="256"> <img src="screenshots/v1.0/09_stage11.png" width="256">
+<img src="screenshots/v1.0/10_hell_original.png" width="256"> <img src="screenshots/v1.0/11_hell_redone.png" width="256"> <img src="screenshots/v1.0/12_jewel_sparkle.png" width="256">
+<img src="screenshots/v1.0/13_jewel_food.png" width="256"> <img src="screenshots/v1.0/14_ending.png" width="256">
 </p>
 
-Hell before and after (middle row); a Stage 12 jewel spot sparkling, and the food its jewel now gives (bottom row).
+Hell in the original (platforms invisible) and in Redone; a Stage 12 jewel spot sparkling, then the food its jewel gives; the new ending.
 
 ## Features
 
