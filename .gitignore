@@ -1,0 +1,14 @@
+# Whitelist: only these are published. No ROMs, patched ROMs, savestates, builds or emulator binaries
+/*
+!/.gitignore
+!/README.md
+!/docs/
+!/screenshots/
+!/tools/
+/tools/*
+!/tools/*.py
+*.nes
+*.mss
+*.ips
+*.zip
+__pycache__/
