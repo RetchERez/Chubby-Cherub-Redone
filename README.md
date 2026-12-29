@@ -73,3 +73,7 @@ Chubby Cherub is a trademark of its owners. This is an unofficial fan patch; no 
 ---
 
 <p align="center"><i>To my Mom</i></p>
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
